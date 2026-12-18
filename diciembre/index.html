@@ -1,1 +1,2062 @@
-pagina de ventas de diciembre
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Maquetita 3D | Maquetas Escolares, Universitarias, Esculturas y Navidad en Santa Cruz</title>
+  <meta name="description" content="Taller creativo en Santa Cruz de la Sierra, Bolivia. Creamos maquetas escolares y universitarias, tallados en plastoformo 3D, esculturas y decoración navideña personalizada.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://gabibrielarojas-sketch.github.io/mimaquetita3d/">
+
+  <!-- Tipografía geométrica moderna fiel al diseño de referencia -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- SEO ESTRUCTURADO JSON-LD (Schema.org LocalBusiness) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Mi Maquetita 3D",
+    "description": "Taller creativo en Santa Cruz de la Sierra especializado en maquetas escolares y universitarias, tallados en plastoformo 3D, esculturas y decoración navideña personalizada.",
+    "url": "https://gabibrielarojas-sketch.github.io/mimaquetita3d/",
+    "telephone": "+59162161402",
+    "areaServed": {
+      "@type": "City",
+      "name": "Santa Cruz de la Sierra"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Santa Cruz de la Sierra",
+      "addressRegion": "Santa Cruz",
+      "addressCountry": "BO"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Servicios de Maquetería 3D y Escultura",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Maquetas Escolares y Universitarias"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Tallados en Plastoformo 3D y Esculturas"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Colección Navideña 3D Personalizada"
+          }
+        }
+      ]
+    }
+  }
+  </script>
+
+  <style>
+    /* ==========================================================================
+       1. RESET Y TOKENS DE DISEÑO (ESTILO NAVIDEÑO: ROJO FESTIVO + VERDE PINO + DORADO)
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --navy: #1e1b2e;
+      --blue: #b91c1c;
+      --blue-bright: #ef4444;
+      --blue-soft: #fef2f2;
+      --emerald: #047857;
+      --emerald-bright: #10b981;
+      --emerald-soft: #d1fae5;
+      --gold: #d97706;
+      --gold-bright: #f59e0b;
+      --gold-soft: #fef3c7;
+      --bg-page: #fffdf9;
+      --surface: #ffffff;
+      --text-muted: #4b5563;
+      --border-light: #fecaca;
+      --border-subtle: #f3e8d8;
+
+      --grad-primary: linear-gradient(135deg, #b91c1c 0%, #047857 100%);
+      --grad-primary-hover: linear-gradient(135deg, #991b1b 0%, #065f46 100%);
+      --grad-festive-gold: linear-gradient(135deg, #dc2626 0%, #d97706 100%);
+      --grad-hero: radial-gradient(circle at 82% 25%, rgba(254, 202, 202, 0.45) 0%, transparent 50%),
+                   radial-gradient(circle at 14% 85%, rgba(167, 243, 208, 0.45) 0%, transparent 50%),
+                   radial-gradient(circle at 50% 10%, rgba(254, 243, 199, 0.55) 0%, transparent 48%),
+                   linear-gradient(180deg, #fff5f5 0%, #f0fdf4 100%);
+
+      --font-h1: clamp(2.1rem, 2.5vw + 1.4rem, 3.5rem);
+      --font-h2: clamp(1.6rem, 1.4vw + 1.15rem, 2.4rem);
+      --font-h3: clamp(1.12rem, 0.4vw + 1rem, 1.32rem);
+      --space-section: clamp(3.25rem, 5.5vw, 5.5rem);
+      --gutter: clamp(1rem, 2.5vw, 2rem);
+
+      --radius-sm: 0.75rem;
+      --radius-md: 1.1rem;
+      --radius-lg: 1.5rem;
+      --radius-pill: 9999px;
+
+      --shadow-card: 0 10px 28px -8px rgba(153, 27, 27, 0.09);
+      --shadow-float: 0 18px 38px -10px rgba(185, 28, 28, 0.22);
+      --transition: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+      .snowflakes {
+        display: none !important;
+      }
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--navy);
+      background-color: var(--bg-page);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ==========================================================================
+       2. ACCESIBILIDAD Y UTILIDADES GENERALES
+       ========================================================================== */
+    .skip-link {
+      position: absolute;
+      inset-block-start: -100px;
+      inset-inline-start: 1rem;
+      background: var(--navy);
+      color: #ffffff;
+      padding: 0.75rem 1.25rem;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      z-index: 2000;
+      text-decoration: none;
+    }
+
+    .skip-link:focus {
+      inset-block-start: 1rem;
+    }
+
+    .container {
+      width: min(100% - (var(--gutter) * 2), 1220px);
+      margin-inline: auto;
+    }
+
+    section {
+      padding-block: var(--space-section);
+    }
+
+    h1, h2, h3 {
+      line-height: 1.14;
+      font-weight: 800;
+      color: var(--navy);
+      letter-spacing: -0.025em;
+    }
+
+    h1 { font-size: var(--font-h1); }
+    h2 { font-size: var(--font-h2); }
+    h3 { font-size: var(--font-h3); }
+
+    .gradient-text {
+      background: var(--grad-primary);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin-inline: auto;
+      margin-block-end: clamp(2.25rem, 4vw, 3.25rem);
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      margin-block-start: 0.85rem;
+      font-size: 1.05rem;
+    }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background-color: rgba(255, 255, 255, 0.96);
+      border: 1.5px solid var(--gold-bright);
+      color: var(--blue);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 0.42rem 1rem;
+      border-radius: var(--radius-pill);
+      box-shadow: 0 4px 14px rgba(185, 28, 28, 0.1);
+      margin-block-end: 1.1rem;
+    }
+
+    .eyebrow-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background-color: var(--emerald-bright);
+      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.25);
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       3. BOTONES PÍLDORA (ESTILO NAVIDEÑO)
+       ========================================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      min-height: 48px;
+      min-width: 48px;
+      padding: 0.8rem 1.55rem;
+      border-radius: var(--radius-pill);
+      font-family: inherit;
+      font-size: 0.96rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+    }
+
+    .btn:focus-visible,
+    a:focus-visible,
+    button:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 3px;
+    }
+
+    .btn-primary {
+      background: var(--grad-primary);
+      color: #ffffff;
+      box-shadow: 0 10px 22px -6px rgba(185, 28, 28, 0.38);
+    }
+
+    .btn-primary:hover {
+      background: var(--grad-primary-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -6px rgba(185, 28, 28, 0.48);
+    }
+
+    .btn-festive {
+      background: var(--grad-festive-gold);
+      color: #ffffff;
+      box-shadow: 0 10px 22px -6px rgba(217, 119, 6, 0.42);
+    }
+
+    .btn-festive:hover {
+      filter: brightness(1.06);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -6px rgba(217, 119, 6, 0.52);
+    }
+
+    .btn-outline {
+      background-color: rgba(255, 255, 255, 0.94);
+      color: var(--emerald);
+      border-color: var(--emerald-bright);
+      box-shadow: 0 6px 16px -6px rgba(4, 120, 87, 0.12);
+    }
+
+    .btn-outline:hover {
+      background-color: #ffffff;
+      border-color: var(--emerald);
+      transform: translateY(-2px);
+    }
+
+    /* ==========================================================================
+       4. CINTA PROMOCIONAL NAVIDEÑA Y CABECERA BLANCA LIMPIA
+       ========================================================================== */
+    .top-promo-bar {
+      background: linear-gradient(90deg, #991b1b 0%, #b91c1c 50%, #047857 100%);
+      color: #ffffff;
+      text-align: center;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 0.5rem 1rem;
+      letter-spacing: 0.01em;
+    }
+
+    .top-promo-bar a {
+      color: #fde68a;
+      text-decoration: underline;
+      margin-inline-start: 0.35rem;
+    }
+
+    .site-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 950;
+      background-color: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-block-end: 1px solid var(--border-subtle);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 76px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      min-height: 48px;
+    }
+
+    .brand-logo-box {
+      position: relative;
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, #fef2f2 0%, #fef3c7 50%, #d1fae5 100%);
+      border: 1.5px solid var(--gold-bright);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-santa-hat {
+      position: absolute;
+      inset-block-start: -9px;
+      inset-inline-end: -7px;
+      pointer-events: none;
+    }
+
+    .brand-info {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-title {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-title span {
+      color: var(--blue);
+    }
+
+    .brand-subtitle {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--emerald);
+    }
+
+    .brand-subtitle {
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      list-style: none;
+    }
+
+    .nav-links a:not(.btn) {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding-inline: 0.85rem;
+      color: var(--navy);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      border-radius: var(--radius-pill);
+      transition: color var(--transition), background-color var(--transition);
+    }
+
+    .nav-links a:not(.btn):hover {
+      color: var(--blue);
+      background-color: var(--blue-soft);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: var(--surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: 12px;
+      color: var(--navy);
+      min-width: 48px;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    @media (max-width: 980px) {
+      .nav-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        inset-block-start: 100%;
+        inset-inline: 0;
+        flex-direction: column;
+        align-items: stretch;
+        background-color: var(--surface);
+        padding: 1rem var(--gutter) 1.5rem;
+        border-block-end: 1px solid var(--border-subtle);
+        box-shadow: var(--shadow-float);
+      }
+
+      .nav-links.is-open {
+        display: flex;
+      }
+    }
+
+    /* ==========================================================================
+       5. HERO SECTION NAVIDEÑO CON COPOS DE NIEVE Y VIDEO ARRIBA A LA DERECHA
+       ========================================================================== */
+    .hero {
+      position: relative;
+      background: var(--grad-hero);
+      padding-block: clamp(2.25rem, 4.5vw, 4rem);
+      border-block-end: 1px solid var(--border-light);
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: radial-gradient(rgba(185, 28, 28, 0.12) 1px, transparent 1px);
+      background-size: 22px 22px;
+      pointer-events: none;
+    }
+
+    /* Copos de nieve decorativos sutiles */
+    .snowflakes {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .snowflake {
+      position: absolute;
+      top: -10%;
+      color: rgba(220, 38, 38, 0.22);
+      font-size: 1.15rem;
+      user-select: none;
+      animation: snowfall 11s linear infinite;
+    }
+
+    .snowflake:nth-child(2n) { color: rgba(5, 150, 105, 0.24); font-size: 0.95rem; }
+    .snowflake:nth-child(3n) { color: rgba(217, 119, 6, 0.28); font-size: 1.25rem; }
+
+    .snowflake:nth-child(1) { left: 6%; animation-duration: 10s; animation-delay: 0s; }
+    .snowflake:nth-child(2) { left: 18%; animation-duration: 13s; animation-delay: 2s; }
+    .snowflake:nth-child(3) { left: 32%; animation-duration: 9.5s; animation-delay: 4s; }
+    .snowflake:nth-child(4) { left: 47%; animation-duration: 12s; animation-delay: 1s; }
+    .snowflake:nth-child(5) { left: 63%; animation-duration: 10.5s; animation-delay: 3s; }
+    .snowflake:nth-child(6) { left: 78%; animation-duration: 14s; animation-delay: 0.5s; }
+    .snowflake:nth-child(7) { left: 91%; animation-duration: 11.5s; animation-delay: 2.5s; }
+
+    @keyframes snowfall {
+      0% { transform: translateY(-10px) rotate(0deg); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.9; }
+      100% { transform: translateY(560px) rotate(360deg); opacity: 0; }
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr;
+      align-items: center;
+      gap: clamp(2rem, 4vw, 3rem);
+    }
+
+    @media (min-width: 920px) {
+      .hero-grid {
+        grid-template-columns: 1.02fr 1fr;
+      }
+    }
+
+    .hero-highlight-wrap {
+      position: relative;
+      display: inline-block;
+    }
+
+    .hero-highlight-text {
+      position: relative;
+      z-index: 2;
+      background: linear-gradient(90deg, #b91c1c 0%, #d97706 50%, #047857 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-highlight-bar {
+      position: absolute;
+      inset-inline: 0;
+      inset-block-end: 0.12em;
+      height: 0.24em;
+      border-radius: var(--radius-pill);
+      background-color: rgba(245, 158, 11, 0.32);
+      z-index: 1;
+    }
+
+    .hero-lead {
+      color: var(--text-muted);
+      font-size: clamp(1.02rem, 0.35vw + 0.96rem, 1.15rem);
+      margin-block: 1.25rem 1.75rem;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      align-items: center;
+    }
+
+    .hero-trust-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+      margin-block-start: 1.75rem;
+      background-color: rgba(255, 255, 255, 0.92);
+      border: 1.5px dashed var(--border-light);
+      border-radius: 18px;
+      padding: 0.7rem 1.15rem;
+      box-shadow: 0 8px 20px -8px rgba(15, 41, 66, 0.08);
+    }
+
+    .mini-badges-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .mini-badge {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+    .mini-badge--blue { background-color: #b91c1c; }
+    .mini-badge--teal { background-color: #d97706; }
+    .mini-badge--green { background-color: #047857; }
+
+    .hero-trust-text strong {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .hero-trust-text span {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       6. ESCENARIO DE VIDEO 3D Y TARJETAS FLOTANTES NAVIDEÑAS (ARRIBA A LA DERECHA)
+       ========================================================================== */
+    .hero-stage {
+      position: relative;
+      width: 100%;
+      max-width: 600px;
+      margin-inline: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding-block: 1.65rem;
+    }
+
+    .hero-video-frame {
+      position: relative;
+      width: 100%;
+      border-radius: var(--radius-lg);
+      background-color: var(--surface);
+      border: 4px solid #ffffff;
+      box-shadow:
+        0 0 0 8px rgba(254, 243, 199, 0.85),
+        0 0 0 12px rgba(220, 38, 38, 0.18),
+        0 24px 50px -12px rgba(185, 28, 28, 0.28);
+      overflow: hidden;
+      z-index: 2;
+    }
+
+    .video-aspect {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background-color: var(--navy);
+    }
+
+    .video-aspect iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .hero-video-caption {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding: 0.7rem 1.15rem;
+      background-color: var(--surface);
+      border-block-start: 1px solid var(--border-subtle);
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .hero-video-caption a {
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .hero-video-caption a:hover {
+      text-decoration: underline;
+    }
+
+    /* Etiquetas flotantes inclinadas alrededor del video */
+    .floating-chip {
+      position: absolute;
+      z-index: 4;
+      background-color: rgba(255, 255, 255, 0.97);
+      border-radius: 16px;
+      padding: 0.55rem 0.95rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      box-shadow: var(--shadow-float);
+      border: 1.5px solid #7dd3fc;
+      max-width: 255px;
+      pointer-events: none;
+    }
+
+    .floating-chip--top-left {
+      inset-block-start: 0;
+      inset-inline-start: -0.35rem;
+      transform: rotate(-3.5deg);
+      border-color: #f59e0b;
+    }
+
+    .floating-chip--bottom-right {
+      inset-block-end: 0;
+      inset-inline-end: -0.35rem;
+      transform: rotate(-2.5deg);
+      border-color: #10b981;
+    }
+
+    .chip-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .chip-icon--blue {
+      background: linear-gradient(135deg, #dc2626 0%, #d97706 100%);
+    }
+
+    .chip-icon--green {
+      background: linear-gradient(135deg, #10b981 0%, #047857 100%);
+    }
+
+    .floating-chip--bottom-right {
+      inset-block-end: 0;
+      inset-inline-end: -0.35rem;
+      transform: rotate(-2.5deg);
+      border-color: #34d399;
+    }
+
+    .chip-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .chip-icon--blue {
+      background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%);
+    }
+
+    .chip-icon--green {
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    }
+
+    .floating-chip strong {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1.2;
+    }
+
+    .floating-chip span {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 540px) {
+      .hero-stage {
+        padding-block: 0.5rem;
+      }
+      .floating-chip {
+        display: none;
+      }
+    }
+
+    /* ==========================================================================
+       7. VITRINA ESPECIAL NAVIDEÑA 3D Y CATÁLOGO DE SERVICIOS
+       ========================================================================== */
+    .xmas-section {
+      background: linear-gradient(180deg, #fff5f5 0%, #fffbeb 55%, #f0fdf4 100%);
+      border-block-end: 1px solid var(--border-light);
+    }
+
+    .xmas-banner-card {
+      background: linear-gradient(135deg, #991b1b 0%, #b91c1c 55%, #065f46 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: clamp(1.35rem, 3vw, 2.1rem);
+      margin-block-end: 2.25rem;
+      box-shadow: var(--shadow-float);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      border: 2px solid #fcd34d;
+    }
+
+    .xmas-banner-card h3 {
+      color: #ffffff;
+      font-size: clamp(1.2rem, 1vw + 1rem, 1.55rem);
+    }
+
+    .xmas-banner-card p {
+      color: #fef3c7;
+      margin-block-start: 0.35rem;
+      max-width: 640px;
+    }
+
+    .xmas-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+      gap: 1.4rem;
+    }
+
+    .xmas-card {
+      background-color: var(--surface);
+      border: 1.5px solid #fecaca;
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .xmas-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-float);
+      border-color: var(--gold-bright);
+    }
+
+    .xmas-art {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-md);
+      background: radial-gradient(circle at 50% 35%, #ffffff 0%, #fef3c7 55%, #fee2e2 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-block-end: 1rem;
+      padding: 0.75rem;
+      border: 1px solid #fde68a;
+    }
+
+    .xmas-art svg {
+      width: 100%;
+      height: 100%;
+      max-height: 165px;
+    }
+
+    .xmas-discount-tag {
+      display: inline-block;
+      font-size: 0.73rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: #991b1b;
+      background-color: #fef3c7;
+      border: 1px solid #f59e0b;
+      padding: 0.22rem 0.65rem;
+      border-radius: var(--radius-pill);
+      margin-block-end: 0.45rem;
+    }
+
+    .xmas-card p {
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      margin-block: 0.45rem 1.2rem;
+    }
+
+    .services-section {
+      background-color: var(--bg-page);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+      gap: 1.5rem;
+    }
+
+    .service-card {
+      background-color: var(--surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-float);
+      border-color: var(--gold-bright);
+    }
+
+    .service-card--featured {
+      border-color: var(--emerald-bright);
+      background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%);
+    }
+
+    .service-card-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-block-end: 1rem;
+    }
+
+    .service-icon-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #fef2f2 0%, #fef3c7 50%, #d1fae5 100%);
+      border: 1px solid #fecaca;
+      color: var(--blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .service-badge {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--emerald);
+      background-color: var(--emerald-soft);
+      padding: 0.22rem 0.65rem;
+      border-radius: var(--radius-pill);
+      margin-block-end: 0.35rem;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .service-features {
+      list-style: none;
+      margin-block: 1.1rem 1.4rem;
+      display: grid;
+      gap: 0.5rem;
+      font-size: 0.92rem;
+      color: var(--navy);
+      font-weight: 500;
+    }
+
+    .service-features li {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    /* ==========================================================================
+       8. GALERÍA VISUAL DE PROYECTOS
+       ========================================================================== */
+    .gallery-section {
+      background: linear-gradient(180deg, #fef2f2 0%, #f0fdf4 100%);
+      border-block: 1px solid var(--border-light);
+    }
+
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+      gap: 1.5rem;
+    }
+
+    .showcase-card {
+      background-color: var(--surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-lg);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-card);
+      text-align: center;
+    }
+
+    .showcase-art {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: var(--radius-md);
+      background: radial-gradient(circle at 35% 30%, #ffffff 0%, #fef3c7 50%, #dcfce7 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-block-end: 1rem;
+      padding: 0.75rem;
+    }
+
+    .showcase-art svg {
+      width: 100%;
+      height: 100%;
+      max-height: 195px;
+    }
+
+    .showcase-card p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-block-start: 0.4rem;
+    }
+
+    /* ==========================================================================
+       9. ¿POR QUÉ ELEGIRNOS? Y CÓMO PEDIR
+       ========================================================================== */
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+      gap: 1.35rem;
+    }
+
+    .pillar-card {
+      background-color: var(--surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.5rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .pillar-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: var(--grad-primary);
+      color: #ffffff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-block-end: 1rem;
+    }
+
+    .pillar-card p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-block-start: 0.45rem;
+    }
+
+    .steps-section {
+      background-color: #fff5f5;
+      border-block-start: 1px solid var(--border-light);
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+      gap: 1.5rem;
+    }
+
+    .step-card {
+      background-color: var(--surface);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-md);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-card);
+    }
+
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--grad-primary);
+      color: #ffffff;
+      font-weight: 800;
+      margin-block-end: 0.9rem;
+    }
+
+    .step-card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      margin-block-start: 0.45rem;
+    }
+
+    /* ==========================================================================
+       10. CONTACTO Y COTIZADOR RÁPIDO A WHATSAPP
+       ========================================================================== */
+    .contact-card-wrap {
+      background: linear-gradient(135deg, #7f1d1d 0%, #b91c1c 48%, #047857 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: clamp(1.75rem, 4vw, 3.25rem);
+      box-shadow: var(--shadow-float);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+      gap: clamp(1.75rem, 3.5vw, 3rem);
+      align-items: center;
+      border: 2px solid #fcd34d;
+    }
+
+    .contact-card-wrap h2 {
+      color: #ffffff;
+    }
+
+    .contact-card-wrap p {
+      color: #fef3c7;
+      margin-block-start: 0.85rem;
+    }
+
+    .contact-checklist {
+      list-style: none;
+      margin-block-start: 1.4rem;
+      display: grid;
+      gap: 0.65rem;
+      font-weight: 600;
+      color: #ffffff;
+    }
+
+    .contact-checklist li {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .quote-form-box {
+      background-color: var(--surface);
+      color: var(--navy);
+      border-radius: var(--radius-md);
+      padding: clamp(1.35rem, 2.5vw, 2rem);
+      box-shadow: var(--shadow-card);
+    }
+
+    .form-group {
+      margin-block-end: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-block-end: 0.4rem;
+      color: var(--navy);
+    }
+
+    .form-control {
+      width: 100%;
+      min-height: 48px;
+      padding: 0.75rem 0.95rem;
+      font-family: inherit;
+      font-size: 0.96rem;
+      color: var(--navy);
+      background-color: #f8fcfe;
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius-sm);
+    }
+
+    textarea.form-control {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    .preview-box {
+      background-color: #fffbeb;
+      border: 1.5px dashed var(--gold-bright);
+      border-radius: var(--radius-sm);
+      padding: 0.85rem 1rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-block-end: 1.15rem;
+    }
+
+    .preview-box strong {
+      display: block;
+      color: var(--navy);
+      margin-block-end: 0.25rem;
+    }
+
+    /* ==========================================================================
+       11. FOOTER Y BOTÓN FLOTANTE DE WHATSAPP
+       ========================================================================== */
+    .site-footer {
+      background-color: var(--navy);
+      color: #cbd5e1;
+      padding-block: 2.5rem;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+      padding-block-end: 1.5rem;
+      border-block-end: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .footer-brand {
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1.2rem;
+    }
+
+    .footer-brand span {
+      color: var(--emerald-bright);
+    }
+
+    .footer-bottom {
+      padding-block-start: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.86rem;
+      color: #94a3b8;
+    }
+
+    .floating-wa {
+      position: fixed;
+      inset-block-end: 1.25rem;
+      inset-inline-end: 1.25rem;
+      z-index: 960;
+      background: var(--grad-primary);
+      color: #ffffff;
+      min-height: 56px;
+      padding-inline: 1.35rem;
+      border-radius: var(--radius-pill);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 12px 28px rgba(2, 132, 199, 0.38);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .floating-wa:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 34px rgba(2, 132, 199, 0.48);
+    }
+
+    @media (max-width: 480px) {
+      .floating-wa span {
+        display: none;
+      }
+      .floating-wa {
+        width: 56px;
+        padding-inline: 0;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- CINTA SUPERIOR NAVIDEÑA Y CABECERA BLANCA LIMPIA -->
+  <div class="top-promo-bar">
+    🎄✨ ¡ESTA NAVIDAD HAZ QUE TU HOGAR BRILLE! Aprovecha nuestros <strong>Descuentos Especiales por Navidad</strong> en Santa Cruz · <a href="#navidad">Ver Colección ↗</a>
+  </div>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#inicio" class="brand" aria-label="Mi Maquetita 3D - Inicio">
+        <span class="brand-logo-box" aria-hidden="true">
+          <!-- Gorrito navideño decorativo sobre el logo -->
+          <svg class="brand-santa-hat" width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 17C5 9 11 5 18 7C16 11 16 14 17 17H4Z" fill="#DC2626"/>
+            <circle cx="19.5" cy="7.5" r="2.5" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+            <rect x="3" y="16" width="15" height="3.5" rx="1.75" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="1"/>
+          </svg>
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 4L4 10.5L14 17L24 10.5L14 4Z" fill="#B91C1C"/>
+            <path d="M4 15.5L14 22L24 15.5" stroke="#047857" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 19.5L14 25.5L24 19.5" stroke="#D97706" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-info">
+          <span class="brand-title">MI MAQUETITA <span>3D</span></span>
+          <span class="brand-subtitle">🎄 Edición Navidad · Santa Cruz</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú de navegación">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="nav-menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#navidad">🎄 Navidad</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#como-pedir">Cómo pedir</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li>
+            <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n." class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              <span>Solicitar cotización →</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+
+    <!-- 1. HERO SECTION NAVIDEÑO CON VIDEO ARRIBA A LA DERECHA -->
+    <section id="inicio" class="hero" aria-labelledby="hero-title">
+      <!-- Copos de nieve decorativos -->
+      <div class="snowflakes" aria-hidden="true">
+        <span class="snowflake">❄</span>
+        <span class="snowflake">✦</span>
+        <span class="snowflake">❄</span>
+        <span class="snowflake">✨</span>
+        <span class="snowflake">❄</span>
+        <span class="snowflake">✦</span>
+        <span class="snowflake">❄</span>
+      </div>
+
+      <div class="container hero-grid">
+        <!-- Columna Izquierda -->
+        <div>
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>🎄 ESPECIAL NAVIDAD · SANTA CRUZ, BOLIVIA</span>
+          </div>
+
+          <h1 id="hero-title">
+            ¡Esta Navidad tu idea<br>
+            <span class="hero-highlight-wrap">
+              <span class="hero-highlight-text">toma forma mágica!</span>
+              <span class="hero-highlight-bar" aria-hidden="true"></span>
+            </span>
+          </h1>
+
+          <p class="hero-lead">
+            Dale vida a tu hogar y a tus proyectos: creamos adornos navideños exclusivos, figuras de Papá Noel, Cascanueces, esculturas y maquetas 3D personalizadas llenas de creatividad.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quiero%20aprovechar%20los%20descuentos%20de%20Navidad%20y%20cotizar%20un%20proyecto." class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+              <span>🎅 Cotizar por WhatsApp ↗</span>
+            </a>
+
+            <a href="#navidad" class="btn btn-outline">
+              <span>🎁 Ver Colección Navidad →</span>
+            </a>
+          </div>
+
+          <!-- Tarjeta píldora inferior con insignias 3D / + / ✓ -->
+          <div class="hero-trust-pill">
+            <div class="mini-badges-row" aria-hidden="true">
+              <span class="mini-badge mini-badge--blue">🎄</span>
+              <span class="mini-badge mini-badge--teal">3D</span>
+              <span class="mini-badge mini-badge--green">✓</span>
+            </div>
+            <div class="hero-trust-text">
+              <strong>Descuentos especiales por Navidad</strong>
+              <span>¡Transformamos tus ideas en creaciones que sorprenden!</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Video principal arriba a la derecha con etiquetas flotantes navideñas -->
+        <div class="hero-stage">
+          <!-- Etiqueta flotante superior izquierda -->
+          <div class="floating-chip floating-chip--top-left">
+            <span class="chip-icon chip-icon--blue" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </span>
+            <div>
+              <strong>🎄 Descuentos de Navidad</strong>
+              <span>Adornos, Esculturas y Maquetas</span>
+            </div>
+          </div>
+
+          <!-- Etiqueta flotante inferior derecha -->
+          <div class="floating-chip floating-chip--bottom-right">
+            <span class="chip-icon chip-icon--green" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </svg>
+            </span>
+            <div>
+              <strong>✨ Creatividad que destaca</strong>
+              <span>Hecho a mano en Santa Cruz</span>
+            </div>
+          </div>
+
+          <!-- Marco de video Vimeo 16:9 -->
+          <div class="hero-video-frame">
+            <div class="video-aspect">
+              <iframe
+                src="https://player.vimeo.com/video/1254696673?badge=0&autopause=0&player_id=0&app_id=58479"
+                title="Video demostrativo de Mi Maquetita 3D"
+                allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <div class="hero-video-caption">
+              <span>🎄 Muestra Real · Mi Maquetita 3D</span>
+              <a href="https://vimeo.com/reviews/6d263cc2-7539-4b62-b90b-1c55c8511363/videos/1254696673" target="_blank" rel="noopener noreferrer">
+                Ver en Vimeo ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. VITRINA ESPECIAL DE NAVIDAD 3D -->
+    <section id="navidad" class="xmas-section" aria-labelledby="navidad-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>🎅 Colección Especial de Temporada</span>
+          </div>
+          <h2 id="navidad-heading">Haz que tu hogar y árbol brillen con <span class="gradient-text">magia y creatividad</span></h2>
+          <p class="section-subtitle">
+            ¿Sientes que a tu decoración navideña o a tu árbol le falta ese toque especial? Renuévalo este año con piezas únicas hechas a mano con calidad y detalles sorprendentes.
+          </p>
+        </div>
+
+        <!-- Banner de oferta navideña -->
+        <div class="xmas-banner-card">
+          <div>
+            <h3>🔥 ¡Aprovecha nuestros Descuentos Especiales por Navidad!</h3>
+            <p>Llena tu hogar, oficina o vitrina de espíritu navideño con figuras decorativas y adornos personalizados en Santa Cruz – Bolivia.</p>
+          </div>
+          <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quiero%20consultar%20los%20descuentos%20especiales%20por%20Navidad." class="btn btn-festive" target="_blank" rel="noopener noreferrer">
+            <span>🎁 Pedir Catálogo por WhatsApp ↗</span>
+          </a>
+        </div>
+
+        <!-- 4 Productos Navideños -->
+        <div class="xmas-grid">
+          <!-- Producto 1: Papá Noel -->
+          <article class="xmas-card">
+            <div>
+              <div class="xmas-art">
+                <svg viewBox="0 0 220 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Figura decorativa de Papá Noel 3D">
+                  <circle cx="110" cy="95" r="46" fill="#DC2626"/>
+                  <rect x="64" y="102" width="92" height="12" rx="4" fill="#1E1B2E"/>
+                  <rect x="101" y="99" width="18" height="18" rx="3" stroke="#F59E0B" stroke-width="3.5" fill="#FEF3C7"/>
+                  <circle cx="110" cy="56" r="24" fill="#FDE68A"/>
+                  <path d="M86 58 C86 84, 134 84, 134 58 Z" fill="#FFFFFF"/>
+                  <path d="M85 48 C90 22, 130 22, 135 48 Z" fill="#DC2626"/>
+                  <rect x="83" y="45" width="54" height="8" rx="4" fill="#FFFFFF"/>
+                  <circle cx="138" cy="34" r="6" fill="#FFFFFF"/>
+                  <circle cx="102" cy="53" r="2.5" fill="#1E1B2E"/>
+                  <circle cx="118" cy="53" r="2.5" fill="#1E1B2E"/>
+                  <circle cx="110" cy="59" r="3.5" fill="#EF4444"/>
+                </svg>
+              </div>
+              <span class="xmas-discount-tag">🔥 Descuento Navidad</span>
+              <h3>Figuras de Papá Noel</h3>
+              <p>Diseños alegres y expresivos ideales para mesas, recibidores, nacimientos y rincones navideños del hogar.</p>
+            </div>
+            <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quiero%20cotizar%20Figuras%20de%20Pap%C3%A1%20Noel%20con%20descuento%20de%20Navidad." class="btn btn-primary" style="width: 100%;" target="_blank" rel="noopener noreferrer">
+              <span>Cotizar Papá Noel ↗</span>
+            </a>
+          </article>
+
+          <!-- Producto 2: Cascanueces Decorativos -->
+          <article class="xmas-card">
+            <div>
+              <div class="xmas-art">
+                <svg viewBox="0 0 220 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cascanueces decorativo 3D">
+                  <rect x="88" y="18" width="44" height="32" rx="4" fill="#1E1B2E"/>
+                  <rect x="84" y="46" width="52" height="6" rx="3" fill="#F59E0B"/>
+                  <polygon points="110,24 114,33 106,33" fill="#F59E0B"/>
+                  <rect x="92" y="52" width="36" height="28" rx="6" fill="#FDE68A"/>
+                  <rect x="103" y="69" width="14" height="14" rx="2" fill="#FFFFFF" stroke="#1E1B2E" stroke-width="1.5"/>
+                  <circle cx="102" cy="61" r="2.5" fill="#1E1B2E"/>
+                  <circle cx="118" cy="61" r="2.5" fill="#1E1B2E"/>
+                  <rect x="85" y="80" width="50" height="44" rx="6" fill="#DC2626"/>
+                  <line x1="92" y1="90" x2="128" y2="90" stroke="#F59E0B" stroke-width="3"/>
+                  <line x1="92" y1="102" x2="128" y2="102" stroke="#F59E0B" stroke-width="3"/>
+                  <rect x="85" y="114" width="50" height="7" fill="#1E1B2E"/>
+                  <rect x="91" y="124" width="15" height="28" fill="#1E3A8A"/>
+                  <rect x="114" y="124" width="15" height="28" fill="#1E3A8A"/>
+                  <rect x="82" y="150" width="56" height="8" rx="4" fill="#047857"/>
+                </svg>
+              </div>
+              <span class="xmas-discount-tag">🔥 Descuento Navidad</span>
+              <h3>Cascanueces Decorativos</h3>
+              <p>Clásicos soldados cascanueces en rojo y dorado, perfectos para entradas, salas y decoración comercial.</p>
+            </div>
+            <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quiero%20cotizar%20Cascanueces%20Decorativos%20con%20descuento%20de%20Navidad." class="btn btn-primary" style="width: 100%;" target="_blank" rel="noopener noreferrer">
+              <span>Cotizar Cascanueces ↗</span>
+            </a>
+          </article>
+
+          <!-- Producto 3: Esculturas Navideñas -->
+          <article class="xmas-card">
+            <div>
+              <div class="xmas-art">
+                <svg viewBox="0 0 220 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Esculturas navideñas 3D árbol y estrellas">
+                  <polygon points="110,24 72,74 148,74" fill="#059669"/>
+                  <polygon points="110,52 62,108 158,108" fill="#047857"/>
+                  <polygon points="110,82 52,142 168,142" fill="#065F46"/>
+                  <rect x="100" y="142" width="20" height="16" rx="2" fill="#92400E"/>
+                  <polygon points="110,10 114,20 125,21 117,28 119,38 110,33 101,38 103,28 95,21 106,20" fill="#F59E0B"/>
+                  <circle cx="96" cy="64" r="5" fill="#EF4444"/>
+                  <circle cx="125" cy="94" r="5.5" fill="#FBBF24"/>
+                  <circle cx="88" cy="124" r="6" fill="#EF4444"/>
+                  <circle cx="132" cy="126" r="5" fill="#FFFFFF"/>
+                </svg>
+              </div>
+              <span class="xmas-discount-tag">🔥 Descuento Navidad</span>
+              <h3>Esculturas Navideñas</h3>
+              <p>Renos, pinos esculpidos, nacimientos y piezas artísticas personalizadas en el tamaño que necesites.</p>
+            </div>
+            <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quiero%20cotizar%20Esculturas%20Navide%C3%B1as%20con%20descuento%20de%20Navidad." class="btn btn-primary" style="width: 100%;" target="_blank" rel="noopener noreferrer">
+              <span>Cotizar Esculturas ↗</span>
+            </a>
+          </article>
+
+          <!-- Producto 4: Bolitas y Adornos para el Árbol -->
+          <article class="xmas-card">
+            <div>
+              <div class="xmas-art">
+                <svg viewBox="0 0 220 170" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bolitas y adornos navideños exclusivos para árbol">
+                  <line x1="82" y1="10" x2="82" y2="48" stroke="#D97706" stroke-width="2.5"/>
+                  <rect x="74" y="46" width="16" height="9" rx="3" fill="#F59E0B"/>
+                  <circle cx="82" cy="92" r="38" fill="#DC2626"/>
+                  <path d="M82 68 V116 M58 92 H106 M65 75 L99 109 M99 75 L65 109" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+                  <line x1="146" y1="10" x2="146" y2="62" stroke="#D97706" stroke-width="2.5"/>
+                  <rect x="139" y="60" width="14" height="8" rx="3" fill="#F59E0B"/>
+                  <circle cx="146" cy="100" r="32" fill="#F59E0B"/>
+                  <polygon points="146,81 151,93 164,95 154,103 157,116 146,110 135,116 138,103 128,95 141,93" fill="#FFFFFF"/>
+                </svg>
+              </div>
+              <span class="xmas-discount-tag">🔥 Descuento Navidad</span>
+              <h3>Bolitas y Adornos para Árbol</h3>
+              <p>Renueva tu árbol de Navidad con esferas exclusivas con relieves de copos de nieve, estrellas y diseños únicos.</p>
+            </div>
+            <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quiero%20cotizar%20Bolitas%20y%20Adornos%20Navide%C3%B1os%20para%20mi%20%C3%A1rbol." class="btn btn-primary" style="width: 100%;" target="_blank" rel="noopener noreferrer">
+              <span>Cotizar Adornos Árbol ↗</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CATÁLOGO DE SERVICIOS PERMANENTES 3D -->
+    <section id="servicios" class="services-section" aria-labelledby="servicios-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Nuestros Servicios</span>
+          </div>
+          <h2 id="servicios-heading">Soluciones 3D diseñadas para <span class="gradient-text">destacar tu proyecto</span></h2>
+          <p class="section-subtitle">
+            Fabricamos piezas a medida con acabados limpios y resistentes en Santa Cruz de la Sierra. Elige tu categoría y cotiza directamente por WhatsApp.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Servicio 1: Maquetas Escolares -->
+          <article class="service-card">
+            <div>
+              <div class="service-card-header">
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                    <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="service-badge">Primaria y Secundaria</span>
+                  <h3>Maquetas Escolares</h3>
+                </div>
+              </div>
+              <p>Representaciones didácticas llenas de color y detalle para ferias de ciencias, exposiciones y trabajos prácticos.</p>
+              <ul class="service-features">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Células 3D, sistemas solares y anatomía</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Ecosistemas, volcanes y relieves geográficos</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Monumentos históricos y escenas culturales</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quisiera%20cotizar%20una%20Maqueta%20Escolar." class="btn btn-primary" style="width: 100%;" target="_blank" rel="noopener noreferrer">
+              <span>Cotizar Maqueta Escolar ↗</span>
+            </a>
+          </article>
+
+          <!-- Servicio 2: Maquetas Universitarias -->
+          <article class="service-card">
+            <div>
+              <div class="service-card-header">
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="3" width="18" height="18" rx="2"/>
+                    <path d="M3 9h18M9 21V9"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="service-badge">Arquitectura e Ingeniería</span>
+                  <h3>Maquetas Universitarias</h3>
+                </div>
+              </div>
+              <p>Precisión técnica a escala para entregas de taller, defensas finales, medicina, ingeniería civil y urbanismo.</p>
+              <ul class="service-features">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Volumetrías, topografías y cortes arquitectónicos</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Estructuras civiles, puentes y plantas industriales</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Modelos anatómicos y prototipos funcionales</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quisiera%20cotizar%20una%20Maqueta%20Universitaria." class="btn btn-primary" style="width: 100%;" target="_blank" rel="noopener noreferrer">
+              <span>Cotizar Maqueta Universitaria ↗</span>
+            </a>
+          </article>
+
+          <!-- Servicio 3: Tallados en Plastoformo 3D -->
+          <article class="service-card">
+            <div>
+              <div class="service-card-header">
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                    <path d="M2 17l10 5 10-5"/>
+                    <path d="M2 12l10 5 10-5"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="service-badge">Volumen y Escenografía</span>
+                  <h3>Tallados en Plastoformo 3D</h3>
+                </div>
+              </div>
+              <p>Piezas ligeras, resistentes y pintadas con acabado profesional para eventos, stands comerciales y decoración.</p>
+              <ul class="service-features">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Letras corpóreas y logotipos en relieve 3D</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Figuras temáticas para fiestas y escenografías</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Acabado liso, texturizado o pintado a medida</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quisiera%20cotizar%20un%20Tallado%20en%20Plastoformo%203D." class="btn btn-primary" style="width: 100%;" target="_blank" rel="noopener noreferrer">
+              <span>Cotizar Tallado 3D ↗</span>
+            </a>
+          </article>
+
+          <!-- Servicio 4: Esculturas Personalizadas -->
+          <article class="service-card">
+            <div>
+              <div class="service-card-header">
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="7" r="4"/>
+                    <path d="M5.5 21a8.38 8.38 0 0 1 13 0"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="service-badge">Arte y Modelado</span>
+                  <h3>Esculturas Personalizadas</h3>
+                </div>
+              </div>
+              <p>Piezas únicas esculpidas a mano con atención minuciosa a las proporciones, expresividad y pintura artística.</p>
+              <ul class="service-features">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Personajes, figuras coleccionables y bustos</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Trofeos conmemorativos y piezas de exhibición</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Acabados tipo piedra, bronce, madera o color</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quisiera%20cotizar%20una%20Escultura%20personalizada." class="btn btn-primary" style="width: 100%;" target="_blank" rel="noopener noreferrer">
+              <span>Cotizar Escultura ↗</span>
+            </a>
+          </article>
+
+          <!-- Servicio 5: Colección Especial Navidad 3D -->
+          <article class="service-card service-card--featured">
+            <div>
+              <div class="service-card-header">
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="service-badge">Descuentos Especiales Navidad</span>
+                  <h3>Colección Navideña 3D</h3>
+                </div>
+              </div>
+              <p>Haz que tu hogar y árbol de Navidad brillen con figuras y adornos exclusivos hechos a mano con creatividad.</p>
+              <ul class="service-features">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Figuras de Papá Noel y Cascanueces decorativos</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Esculturas navideñas, renos y nacimientos 3D</span>
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span>Bolitas y adornos exclusivos para renovar tu árbol</span>
+                </li>
+              </ul>
+            </div>
+            <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quisiera%20aprovechar%20los%20descuentos%20de%20Navidad%20y%20cotizar%20adornos%20navide%C3%B1os." class="btn btn-primary" style="width: 100%;" target="_blank" rel="noopener noreferrer">
+              <span>Pedir Colección Navidad ↗</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. GALERÍA VISUAL DE CREACIONES 3D -->
+    <section id="galeria" class="gallery-section" aria-labelledby="galeria-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Galería de Creaciones</span>
+          </div>
+          <h2 id="galeria-heading">Proyectos hechos con <span class="gradient-text">detalle y creatividad</span></h2>
+          <p class="section-subtitle">
+            Desde modelos educativos y arquitectónicos hasta esculturas y adornos navideños personalizados en Santa Cruz.
+          </p>
+        </div>
+
+        <div class="showcase-grid">
+          <div class="showcase-card">
+            <div class="showcase-art">
+              <svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Maqueta 3D de célula eucariota">
+                <ellipse cx="160" cy="130" rx="115" ry="82" fill="#BAE6FD" stroke="#0284C7" stroke-width="3"/>
+                <ellipse cx="160" cy="126" rx="108" ry="74" fill="#F0F9FF"/>
+                <circle cx="160" cy="125" r="32" fill="#1D4ED8"/>
+                <path d="M160 93 A32 32 0 0 1 160 157 Z" fill="#38BDF8"/>
+                <rect x="78" y="88" width="12" height="44" rx="6" fill="#10B981"/>
+                <rect x="92" y="84" width="12" height="48" rx="6" fill="#059669"/>
+                <rect x="195" y="92" width="44" height="18" rx="9" fill="#FB923C"/>
+                <rect x="115" y="164" width="46" height="18" rx="9" fill="#FB923C"/>
+                <circle cx="225" cy="148" r="8" fill="#10B981"/>
+                <circle cx="110" cy="155" r="7" fill="#EF4444"/>
+              </svg>
+            </div>
+            <h3>Maquetas Biológicas y Escolares</h3>
+            <p>Células 3D, sistemas del cuerpo humano, relieves y proyectos escolares llenos de color.</p>
+          </div>
+
+          <div class="showcase-card">
+            <div class="showcase-art">
+              <svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Maqueta arquitectónica y tallado 3D">
+                <polygon points="160,205 55,152 160,98 265,152" fill="#E0F2FE" stroke="#0284C7" stroke-width="2.5"/>
+                <polygon points="145,165 95,140 95,72 145,97" fill="#0284C7"/>
+                <polygon points="145,165 195,140 195,72 145,97" fill="#0F2942"/>
+                <polygon points="145,97 95,72 145,47 195,72" fill="#7DD3FC"/>
+                <circle cx="215" cy="145" r="16" fill="#10B981"/>
+                <circle cx="232" cy="152" r="12" fill="#059669"/>
+              </svg>
+            </div>
+            <h3>Maquetas Universitarias y Plastoformo</h3>
+            <p>Volumetrías arquitectónicas, estructuras a escala, letras corpóreas y escenografías.</p>
+          </div>
+
+          <div class="showcase-card">
+            <div class="showcase-art">
+              <svg viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Adornos y esculturas navideñas 3D">
+                <circle cx="122" cy="135" r="46" fill="#DC2626"/>
+                <rect x="112" y="80" width="20" height="12" rx="4" fill="#F59E0B"/>
+                <path d="M122 108 V162 M95 135 H149 M103 116 L141 154 M141 116 L103 154" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="202" cy="142" r="38" fill="#F59E0B"/>
+                <rect x="194" y="96" width="16" height="10" rx="3" fill="#0F2942"/>
+                <polygon points="202,122 208,136 223,138 212,148 215,162 202,155 189,162 192,148 181,138 196,136" fill="#FFFFFF"/>
+              </svg>
+            </div>
+            <h3>Colección Navideña 3D</h3>
+            <p>Figuras de Papá Noel, Cascanueces, esculturas y bolitas exclusivas con descuento.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ¿POR QUÉ ELEGIRNOS? -->
+    <section id="por-que-elegirnos" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>¿Por qué elegirnos?</span>
+          </div>
+          <h2 id="why-heading">Calidad artesanal y <span class="gradient-text">compromiso con tu entrega</span></h2>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <h3>Detalle que impresiona</h3>
+            <p>Cuidamos cada textura, proporción y acabado de pintura para que tu maqueta o escultura destaque a primera vista.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <h3>Puntualidad garantizada</h3>
+            <p>Planificamos cada pedido según tu fecha de defensa, feria escolar o celebración navideña para entregar siempre a tiempo.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+                <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+              </svg>
+            </div>
+            <h3>100% Hecho a tu medida</h3>
+            <p>Trabajamos a partir de tus planos, imágenes de referencia o idea verbal adaptándonos al tamaño y presupuesto que necesitas.</p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <h3>Atención en Santa Cruz</h3>
+            <p>Trato directo sin intermediarios vía WhatsApp y coordinación segura de entrega en Santa Cruz de la Sierra.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CÓMO PEDIR EN 3 PASOS -->
+    <section id="como-pedir" class="steps-section" aria-labelledby="steps-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Proceso Simple</span>
+          </div>
+          <h2 id="steps-heading">Cómo pedir tu maqueta en <span class="gradient-text">3 pasos</span></h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>Envíanos tu idea o referencia</h3>
+            <p>Escríbenos por WhatsApp indicando el tema, medidas aproximadas, boceto o producto navideño que deseas y la fecha de entrega.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>Recibe tu cotización clara</h3>
+            <p>Definimos materiales, escala y nivel de detalle para darte un presupuesto justo y confirmar la fecha exacta de entrega.</p>
+          </div>
+
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>Fabricación y entrega puntual</h3>
+            <p>Damos forma a tu proyecto en nuestro taller en Santa Cruz y coordinamos la entrega listo para presentar o decorar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACTO Y COTIZADOR RÁPIDO A WHATSAPP -->
+    <section id="contacto" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-card-wrap">
+          <div>
+            <h2 id="contact-heading">¿Listo para que tu idea tome forma?</h2>
+            <p>
+              Prepara tu consulta en segundos y envíala directamente a nuestro WhatsApp en Santa Cruz de la Sierra. Te asesoramos sin compromiso.
+            </p>
+            <ul class="contact-checklist">
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Maquetas escolares y universitarias a escala</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Tallados en plastoformo 3D y esculturas personalizadas</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Colección Navidad con descuentos especiales</span>
+              </li>
+              <li>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6ee7b7" stroke-width="2.6" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>WhatsApp directo: +591 62161402</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="quote-form-box">
+            <form id="whatsapp-quote-form" novalidate>
+              <div class="form-group">
+                <label for="service-select">¿Qué proyecto deseas cotizar?</label>
+                <select id="service-select" class="form-control">
+                  <option value="Maqueta Escolar">Maqueta Escolar (Células, Sistema Solar, Relieves, etc.)</option>
+                  <option value="Maqueta Universitaria">Maqueta Universitaria (Arquitectura, Ingeniería, Medicina)</option>
+                  <option value="Tallado en Plastoformo 3D">Tallado en Plastoformo 3D</option>
+                  <option value="Escultura Personalizada">Escultura Personalizada</option>
+                  <option value="Colección Navideña 3D (Descuentos Especiales)">Colección Navideña 3D (Papá Noel, Cascanueces, Adornos)</option>
+                  <option value="Otro Proyecto a Medida">Otro Proyecto a Medida</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="project-details">Detalles, medidas o fecha de entrega (opcional)</label>
+                <textarea id="project-details" class="form-control" maxlength="280" placeholder="Ej. Necesito una maqueta de célula eucariota de 40x40 cm para el viernes..."></textarea>
+              </div>
+
+              <div class="preview-box" aria-live="polite">
+                <strong>Vista previa de tu mensaje a WhatsApp:</strong>
+                <span id="message-preview-text">Hola Mi Maquetita 3D, me gustaría cotizar: Maqueta Escolar.</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <span>Enviar cotización por WhatsApp ↗</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">MI MAQUETITA <span>3D</span></div>
+          <p>Santa Cruz de la Sierra, Bolivia · ¡Transformamos tus ideas en creaciones que sorprenden!</p>
+        </div>
+
+        <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quisiera%20solicitar%20una%20cotizaci%C3%B3n." class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+          <span>WhatsApp: +591 62161402</span>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="current-year">2026</span> Mi Maquetita 3D — Santa Cruz, Bolivia.</span>
+        <span>Tus consultas se envían directamente vía WhatsApp sin almacenamiento de datos personales.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+  <a href="https://wa.me/59162161402?text=Hola%20Mi%20Maquetita%203D%2C%20quisiera%20cotizar%20una%20maqueta%20o%20proyecto%203D." class="floating-wa" target="_blank" rel="noopener noreferrer" aria-label="Cotizar por WhatsApp con Mi Maquetita 3D">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const WHATSAPP_NUMBER = '59162161402';
+
+      // Año dinámico
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Menú móvil accesible
+      const navToggle = document.getElementById('nav-toggle');
+      const navMenu = document.getElementById('nav-menu');
+      if (navToggle && navMenu) {
+        navToggle.addEventListener('click', () => {
+          const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+          navToggle.setAttribute('aria-expanded', String(!isExpanded));
+          navMenu.classList.toggle('is-open', !isExpanded);
+        });
+
+        navMenu.addEventListener('click', (event) => {
+          if (event.target.closest('a')) {
+            navToggle.setAttribute('aria-expanded', 'false');
+            navMenu.classList.remove('is-open');
+          }
+        });
+      }
+
+      // Cotizador interactivo hacia WhatsApp
+      const quoteForm = document.getElementById('whatsapp-quote-form');
+      const serviceSelect = document.getElementById('service-select');
+      const detailsInput = document.getElementById('project-details');
+      const previewText = document.getElementById('message-preview-text');
+
+      function buildQuoteMessage() {
+        const selectedService = serviceSelect ? serviceSelect.value.trim() : 'Maqueta Escolar';
+        const rawDetails = detailsInput ? detailsInput.value.trim() : '';
+
+        let message = 'Hola Mi Maquetita 3D, me gustaría cotizar: ' + selectedService + '.';
+        if (rawDetails.length > 0) {
+          message += ' Detalles: ' + rawDetails;
+        }
+        return message;
+      }
+
+      function updatePreview() {
+        if (previewText) {
+          previewText.textContent = buildQuoteMessage();
+        }
+      }
+
+      if (serviceSelect) {
+        serviceSelect.addEventListener('change', updatePreview);
+      }
+
+      if (detailsInput) {
+        detailsInput.addEventListener('input', updatePreview);
+      }
+
+      if (quoteForm) {
+        quoteForm.addEventListener('submit', (event) => {
+          event.preventDefault();
+          const finalMessage = buildQuoteMessage();
+          const safeUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(finalMessage);
+          window.open(safeUrl, '_blank', 'noopener,noreferrer');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
